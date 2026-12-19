@@ -11,6 +11,11 @@ ActivityPub 実装したいなぁと `git init` してから5年以上経って�
 
 API は client to server を利用する想定のため、実装固有のクライアントAPI は無視する。
 
+## 追記 (2026-12-19)
+
+[ActivityPub 1.1](https://www.w3.org/TR/activitypub11/) の[最初の作業草案](https://www.w3.org/TR/2026/WD-activitypub11-20261210/)が 2026-12-10 に公開された（[履歴](https://www.w3.org/standards/history/activitypub11/)）。エラッタが取り込まれ、現実の実装で使われていることに即した変更が幾つか含まれている。もしかしたら幾つかの文書は参照しなくてもよくなるかもしれない
+
+
 ## ActivityPub コア仕様
 
 まず読まなければならないもの。エラッタは気にした方が良い。例えば JSON-LD で `@id` には `null` が許容されないのだが、勧告の _3.1 Object Identifiers_ では `null` を使うよう指示されている箇所がある。エラッタでは当然これを否定していて勧告後の編集者草案ではこの文言は削除されている。
