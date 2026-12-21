@@ -14,18 +14,18 @@ group :production, :jekyll_plugins do
   ## Markdown converter for GitHub Flavored Markdown
   # gem "jekyll-commonmark-ghpages", "~> 2.0"
 
-  gem "jekyll-feed", "~> 0.16" # RSS Atom feed
+  gem "jekyll-feed", "~> 0.18" # RSS Atom feed
   gem "jekyll-sitemap", "~> 1.4" # XML sitemap
 
-  gem "jekyll-titles-from-headings", "~> 0.5" # Page title
+  gem "jekyll-titles-from-headings", "~> 0.6" # Page title
 
   # gem "jekyll-paginate", "~> 1.1" # Pagination
   gem "jekyll-paginate-v2", "~> 3.0"
 
   gem "jekyll-default-layout", "~> 0.2" # Automatically sets layout
 
-  gem "jekyll-relative-links", "~> 0.8" # Relative links to markdown file
-  gem "jekyll-redirect-from", "~> 0.16" # Redirection from another posts
+  gem "jekyll-relative-links", "~> 0.9" # Relative links to markdown file
+  gem "jekyll-redirect-from", "~> 0.17" # Redirection from another posts
 
   # gem "jekyll-readme-index", "~> 0.3" # README to index.html
   # gem "jekyll-optional-front-matter", "~> 0.3" # All markdown files convert to html
